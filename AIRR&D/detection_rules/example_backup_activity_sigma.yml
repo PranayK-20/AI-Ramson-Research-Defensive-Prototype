@@ -1,0 +1,23 @@
+title: Illustrative Unusual Backup Activity Alert
+id: 4f2f7e13-7c52-4b5d-a66e-2cdb2d6f0001
+status: experimental
+description: >
+  Conceptual Sigma starting point. Detects a burst of backup-related
+  file deletion events only if the endpoint logging platform records
+  the relevant event fields. Tune to your environment.
+logsource:
+  category: file_delete
+  product: windows
+detection:
+  selection:
+    TargetFilename|contains:
+      - '\\Backup\\'
+      - '\\Backups\\'
+  condition: selection
+level: medium
+falsepositives:
+  - Authorized backup retention or cleanup jobs
+  - Administrator maintenance
+tags:
+  - attack.impact
+  - attack.t1490

@@ -1,0 +1,4 @@
+case_id,affected_endpoints,downtime_hours,recovery_cost_per_hour,data_recovery_cost,other_recovery_cost
+CASE-001,5,3,2500,12000,5000
+CASE-002,40,18,4500,85000,30000
+CASE-003,12,7,3000,25000,10000

@@ -1,0 +1,6 @@
+timestamp,table_name,operation,records_affected,actor,alert
+2026-11-20T09:00:00,students,UPDATE,2,staff_user,No threshold alert
+2026-11-20T09:02:00,attendance,INSERT,5,staff_user,No threshold alert
+2026-11-20T09:05:00,students,UPDATE,180,unknown_test_actor,REVIEW: large simulated database change
+2026-11-20T09:06:00,faculty,DELETE,75,unknown_test_actor,REVIEW: large simulated database change
+2026-11-20T09:10:00,exams,SELECT,20,staff_user,No threshold alert

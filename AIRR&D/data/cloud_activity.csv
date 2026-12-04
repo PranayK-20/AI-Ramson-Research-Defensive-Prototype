@@ -1,0 +1,6 @@
+timestamp,storage_area,operation,files_affected,actor
+2026-11-20T10:00:00,course-materials,UPLOAD,2,student_user
+2026-11-20T10:03:00,shared-documents,MODIFY,4,staff_user
+2026-11-20T10:05:00,shared-documents,RENAME,95,unknown_test_actor
+2026-11-20T10:06:00,archives,DELETE,80,unknown_test_actor
+2026-11-20T10:10:00,course-materials,DOWNLOAD,3,student_user

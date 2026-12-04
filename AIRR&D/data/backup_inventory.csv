@@ -1,0 +1,6 @@
+backup_id,storage_location,offline_or_immutable,access_separated,last_tested_days
+BKP-001,offline_media,yes,yes,14
+BKP-002,same_server,no,no,240
+BKP-003,cloud_object_lock,yes,yes,30
+BKP-004,network_share,no,yes,95
+BKP-005,same_server,no,no,400

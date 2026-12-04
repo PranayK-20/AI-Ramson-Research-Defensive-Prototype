@@ -1,0 +1,6 @@
+backup_id,risk_score,risk_level,findings
+BKP-001,0,LOW,No exposure conditions in this simple checklist were flagged
+BKP-002,100,HIGH,Backup is stored on the same server as primary workloads; Backup is not marked offline or immutable; Backup access is not separated; Recovery test is more than 180 days old
+BKP-003,0,LOW,No exposure conditions in this simple checklist were flagged
+BKP-004,50,MEDIUM,Network-share backup may be reachable from connected systems; Backup is not marked offline or immutable; Recovery test is more than 90 days old
+BKP-005,100,HIGH,Backup is stored on the same server as primary workloads; Backup is not marked offline or immutable; Backup access is not separated; Recovery test is more than 180 days old
